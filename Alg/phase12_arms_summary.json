@@ -1,0 +1,258 @@
+{
+ "headline_transe_test_mrr": 0.0741,
+ "headline_transe_test_h10": 0.2383,
+ "headline_transe_test_h1": 0.0035,
+ "headline_transe_val_mrr": 0.0768,
+ "popularity_cleaned_mrr": 0.0339,
+ "popularity_cleaned_h10": 0.0641,
+ "popularity_cleaned_h1": 0.0164,
+ "popularity_cleaned_h3": 0.0352,
+ "popularity_full_mrr": 0.2481,
+ "popularity_full_h10": 0.2714,
+ "s3_refit_test_mrr": 0.0741,
+ "s3_proximity_mrr": 0.0721,
+ "s3_proximity_h10": 0.2391,
+ "s3_shuffled_mrr_mean": 0.0754,
+ "s3_shuffled_mrrs": [
+  0.0764,
+  0.0736,
+  0.0762
+ ],
+ "s3_true_minus_proximity_diff": 0.0021,
+ "s3_true_minus_proximity_ci": [
+  0.0008,
+  0.0035
+ ],
+ "s3_true_minus_shuffled_seed7_diff": -0.0023,
+ "s3_true_minus_shuffled_seed7_ci": [
+  -0.0046,
+  -0.0001
+ ],
+ "head_self_tail_queries": 1254,
+ "head_self_head_queries": 1253,
+ "per_degree_mrr": [
+  [
+   "degree 0",
+   594,
+   0.0109
+  ],
+  [
+   "degree 1 to 2",
+   564,
+   0.1186
+  ],
+  [
+   "degree 3 to 5",
+   392,
+   0.1428
+  ],
+  [
+   "degree 6 to 10",
+   436,
+   0.0746
+  ],
+  [
+   "degree 11 to 50",
+   426,
+   0.0547
+  ],
+  [
+   "degree 51 plus",
+   148,
+   0.0314
+  ]
+ ],
+ "s4_split_mrrs": [
+  0.0741,
+  0.0646,
+  0.0793,
+  0.073
+ ],
+ "s4_split_mean": 0.0727,
+ "s4_split_sample_std": 0.0061,
+ "s4_results": {
+  "7": [
+   0.0793,
+   0.0757,
+   70,
+   0.0787
+  ],
+  "2026": [
+   0.073,
+   0.0751,
+   50,
+   0.072
+  ]
+ },
+ "s5_heldout_relation_mrr": 0.0595,
+ "s5_heldout_relation_n": 120,
+ "s5_heldout_relations": [
+  "apply",
+  "contain",
+  "enable",
+  "include",
+  "involve"
+ ],
+ "s5_heldout_entity_mrr": 0.0048,
+ "s5_heldout_entity_n": 418,
+ "s6_first_hop_ok": 47,
+ "s6_kg_given_first_hop_ok": 0.6596,
+ "s6_kg_given_first_hop_fail": 0.0588,
+ "s7_mean_top1_prob": 0.0011,
+ "s7_mean_true_prob": 0.0005,
+ "s7_median_rank": 425,
+ "s7_mean_rank": 1093.8,
+ "s2_text_only_mrr": 0.1342,
+ "s2_text_only_h10": 0.3531,
+ "s2_blended_mrr": 0.1544,
+ "s2_blended_h10": 0.423,
+ "s2_empty_descriptions": 1015,
+ "s1_status": "run",
+ "s1_pykeen": [
+  {
+   "model": "TransE",
+   "embedding_dim": 64,
+   "lr": 0.01,
+   "num_negs_per_pos": 1,
+   "loss": "default",
+   "inverse_triples": false,
+   "val_mrr": 0.036,
+   "val_h10": 0.1132,
+   "test_mrr": 0.0357,
+   "test_h1": 0.0,
+   "test_h10": 0.1141,
+   "error": null
+  },
+  {
+   "model": "TransE",
+   "embedding_dim": 128,
+   "lr": 0.01,
+   "num_negs_per_pos": 1,
+   "loss": "default",
+   "inverse_triples": false,
+   "val_mrr": 0.0325,
+   "val_h10": 0.1058,
+   "test_mrr": 0.0356,
+   "test_h1": 0.0008,
+   "test_h10": 0.1137,
+   "error": null
+  },
+  {
+   "model": "TransE",
+   "embedding_dim": 64,
+   "lr": 0.001,
+   "num_negs_per_pos": 1,
+   "loss": "default",
+   "inverse_triples": false,
+   "val_mrr": 0.003,
+   "val_h10": 0.007,
+   "test_mrr": 0.0025,
+   "test_h1": 0.0,
+   "test_h10": 0.0043,
+   "error": null
+  },
+  {
+   "model": "TransE",
+   "embedding_dim": 64,
+   "lr": 0.01,
+   "num_negs_per_pos": 32,
+   "loss": "default",
+   "inverse_triples": false,
+   "val_mrr": 0.0183,
+   "val_h10": 0.0612,
+   "test_mrr": 0.019,
+   "test_h1": 0.0,
+   "test_h10": 0.0668,
+   "error": null
+  },
+  {
+   "model": "TransE",
+   "embedding_dim": 64,
+   "lr": 0.01,
+   "num_negs_per_pos": 1,
+   "loss": "softplus",
+   "inverse_triples": false,
+   "val_mrr": 0.0784,
+   "val_h10": 0.2519,
+   "test_mrr": 0.0766,
+   "test_h1": 0.0008,
+   "test_h10": 0.2594,
+   "error": null
+  },
+  {
+   "model": "ComplEx",
+   "embedding_dim": 64,
+   "lr": 0.01,
+   "num_negs_per_pos": 1,
+   "loss": "default",
+   "inverse_triples": false,
+   "val_mrr": 0.0016,
+   "val_h10": 0.0008,
+   "test_mrr": 0.0017,
+   "test_h1": 0.0,
+   "test_h10": 0.002,
+   "error": null
+  },
+  {
+   "model": "ComplEx",
+   "embedding_dim": 128,
+   "lr": 0.01,
+   "num_negs_per_pos": 1,
+   "loss": "default",
+   "inverse_triples": false,
+   "val_mrr": 0.0028,
+   "val_h10": 0.0039,
+   "test_mrr": 0.0027,
+   "test_h1": 0.0012,
+   "test_h10": 0.002,
+   "error": null
+  },
+  {
+   "model": "ComplEx",
+   "embedding_dim": 64,
+   "lr": 0.001,
+   "num_negs_per_pos": 1,
+   "loss": "default",
+   "inverse_triples": false,
+   "val_mrr": 0.0017,
+   "val_h10": 0.0031,
+   "test_mrr": 0.0016,
+   "test_h1": 0.0,
+   "test_h10": 0.0023,
+   "error": null
+  },
+  {
+   "model": "ConvE",
+   "embedding_dim": 64,
+   "lr": 0.001,
+   "num_negs_per_pos": 1,
+   "loss": "default",
+   "inverse_triples": true,
+   "val_mrr": 0.0074,
+   "val_h10": 0.0136,
+   "test_mrr": 0.0043,
+   "test_h1": 0.0008,
+   "test_h10": 0.007,
+   "error": null
+  }
+ ],
+ "s1_best": {
+  "model": "TransE",
+  "embedding_dim": 64,
+  "lr": 0.01,
+  "num_negs_per_pos": 1,
+  "loss": "softplus",
+  "inverse_triples": false,
+  "val_mrr": 0.0784,
+  "val_h10": 0.2519,
+  "test_mrr": 0.0766,
+  "test_h1": 0.0008,
+  "test_h10": 0.2594,
+  "error": null
+ },
+ "s1_cv": [
+  0.0649,
+  0.0657,
+  0.0666
+ ]
+}

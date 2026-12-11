@@ -1,0 +1,214 @@
+question_id,head,relation_1,middle_true,relation_2,answer,kg_correct_1,kg_correct_5,tfidf_correct_1,tfidf_correct_5,first_hop_middle_in_top5,first_hop_rank_middle,tfidf_answer_named_in_desc,gold_desc_names_answer
+0,test conditions,cover,Power supply options,require,RF parameters,0,0,1,1,0,4239,1,1
+1,update,require,Application Server,refer,3GPP TS 23.228,0,0,0,0,0,1460,0,1
+2,subscriptionId,include,Resource URI,Condition,Table 6.1.3.2.2-1,0,0,0,0,0,566,0,1
+3,5G MBS Session control role,initiate,MC Service server,Condition,Media,0,0,0,0,0,513,0,0
+4,local policy,Condition,MCData client,Condition,MCData user,0,0,0,0,0,3060,0,1
+5,satellite access operation,Condition,present document,specify,BS,0,0,0,0,0,1334,0,1
+6,Npkmf_ResolveRemoteUserId API,apply,Feature negotiation,"Condition,use",extensibility mechanism,0,0,0,0,0,1004,0,1
+7,Short cycle,not configured,DRX operation,receive,DRX command MAC control element,0,0,0,1,0,3470,1,1
+8,SliceAuthCtxId,generate,NSSAAF,Condition,Resource URI,0,0,0,0,0,834,0,1
+9,Resource URI variables,include,revocNotifUri,contain,Notification URI,0,0,0,0,0,44,0,1
+10,Traffic levels,measure,Network,use,Traffic,0,1,0,0,0,6,1,1
+11,6.1.6.3,"Condition,defined in",Enumeration,Condition,"6.1.6.3)##
+(",0,0,0,0,0,8,0,0
+12,spatial anchors management,Condition,On-network mobile metaverse application layer architecture,Condition,clause 6.1,0,0,0,0,0,4014,0,1
+13,slice-specific authentication and authorization process,involve,NSSAAF,is_defined_as,Network Slice-specific and SNPN Authentication and Authorization Function,0,0,0,0,0,477,0,0
+14,most significant,Condition,bit ordering,Condition,GSM Technical Specifications,0,1,0,1,1,3,0,0
+15,SMAddressInfo,Condition,Table 6.1.6.2.3.5-1,Condition,sMaddressType,0,1,0,1,0,7,1,1
+16,6.2.6.3,Condition,Simple data types,Condition,Table 6.2.6.3.2-1,0,0,0,0,0,10,0,1
+17,"clause 4.2.9.1)##
+(",Condition,AMF,re-initiate,slice-specific authentication and authorization,0,0,1,1,0,615,1,1
+18,NF service consumer,use,Nnwdaf_EventsSubscription_Subscribe,trigger,NWDAF,0,0,0,0,0,1437,0,1
+19,M-TMSI,construct_from,S-TMSI,use,paging,0,0,0,1,0,3914,1,1
+20,clause 7,include,General,fall under,VFL procedures,0,0,1,1,0,2826,1,1
+21,Timer Expiry Notification,receive,NF Consumer,generate,IMMEDIATE_REPORT,0,0,0,0,0,887,0,0
+22,TLV object length = 1,Condition,MM message,contains,File Identifier / SFI,0,0,0,1,1,3,1,1
+23,LCS Information parameter,use,LCS charging,Condition,Service Information parameter,0,1,1,1,1,3,1,1
+24,RAN impact,evaluate,Solution #38,base_on,network energy related,0,0,0,0,0,4111,0,0
+25,3GPP TS 23.228),Condition,General Architecture,builds upon,Ph reference point,0,1,0,0,1,2,0,1
+26,Solution #13,target,User Plane Function,involve,UPF information exchange,0,0,0,0,0,7,0,1
+27,Service,manage,NEF,enable,UPF Event Exposure,0,0,0,0,0,773,0,1
+28,subscriber information,represent,NF Group IDs,include,Routing Indicator,0,0,0,0,0,4588,0,0
+29,MODEL_B,include,DirectDiscoveryModel,used by,UE,0,0,0,0,0,4024,1,1
+30,A-DACM function,interface,VAL layer,Condition,Avatar upload,0,0,1,1,0,10,0,1
+31,Energy saving,part of,Solution #37,support,UE,0,0,0,0,0,1708,1,1
+32,A-DACM function,expose,VAL layer,Condition,Solution evaluation,0,0,0,1,0,10,0,0
+33,V2X UE,send,Deliver_UL_Message service operation,deliver,service consumer,0,0,0,0,0,503,1,1
+34,Table 6.1.3.3.2-1,Condition,Resource URI,Condition,Table 5.3.2.2-1,0,0,0,0,0,11,1,1
+35,input data collection parameters,provide,AF services,Condition,Solution#12,0,1,1,1,1,3,1,0
+36,solution,include,spatial coverage,perform,MMES,0,0,0,0,0,3494,0,1
+37,binary data,exclude,current version,exist,Custom Operations,0,0,0,0,0,3821,0,1
+38,custom operation,generate,SoR security material,associated with,resource,0,0,0,1,0,502,1,1
+39,MCData user profile document,Condition,MCData imminent peril group communication cancellation request,Condition,allow-cancel-imminent-peril,0,1,1,1,1,4,0,1
+40,Proactive UICC,initiate,UICC,receive,Profile Download,0,0,1,1,0,3489,0,0
+41,VAL layer,interface,A-DACM function,provide,Avatar upload,0,1,0,1,0,8,1,0
+42,reference point representation,include,service-based representation,enable,network functions,0,0,0,0,0,4452,0,1
+43,information flow,reuse,Media distribution release,reuse,Information flow,0,0,0,0,0,4441,1,1
+44,key issue,Condition,multiple metaverses,apply,permission control,0,1,0,0,1,3,0,0
+45,Resource URI,include,prose-keys,Condition,Table 6.1.3.2.2-1,0,0,0,0,0,17,0,0
+46,OMA term trace indication,Condition,SLT-AC-1,Condition,OMA term Authorised Actor,0,0,0,0,0,1959,1,1
+47,ProblemDetailExtension,include,RecordMeta,Condition,NF service producer,0,0,0,0,0,2357,0,1
+48,triggers,Condition,RoamingChargingProfile,is a type of,Type RoamingChargingProfile,0,0,0,0,0,1181,0,1
+49,Decision announcement,Condition,"Decision announcement)##
+(relationship",Condition,rejected,0,0,1,1,0,1201,1,1
+50,normal operating conditions,Condition,repeater type 1-C,apply,BS-side connector,0,0,0,0,1,2,0,1
+51,measurement job administration functions,manage,Measurement jobs,visible at,EM,0,1,1,1,1,4,1,1
+52,extensibility mechanism,use,Npkmf_Discovery API,Condition,Feature negotiation,0,0,0,1,1,4,1,0
+53,MC services,Condition,location information,require,Procedure,0,0,0,0,0,3525,1,1
+54,solution,Condition,Solution evaluation,support,application layer analytics,0,0,0,0,0,3891,0,1
+55,Uu interface,use,Con-current operation,use,sidelink,0,0,0,0,0,3964,0,1
+56,Mobile Originated Location Request (MO,Condition,Mobile Originated Location Request (MO-LR),involve,OCS,0,0,0,1,0,10,1,1
+57,prose-keys,include,Resource URI,use,apiRoot,0,0,0,0,1,3,0,1
+58,table 6.1.6.3.5-1)##,Condition,ChargingCharacteristicsSelectionMode,Condition,ROAMING_DEFAULT,0,0,0,0,0,2901,0,0
+59,step 5,reference,MBS session control role,perform,MC service server 2,0,0,1,1,1,2,1,1
+60,Av5gAka,contain,hxresStar,Condition,"Table 6.1.6.2.5-1)##
+<|COMPLETE|",0,1,0,1,1,4,0,0
+61,bearer management,perform,MCPTT UE,use,APNs,0,0,0,0,0,2184,0,1
+62,QoS requirements,Condition,4.3.4)##,Condition,Relative Time Stamp Accuracy,0,1,0,0,1,3,0,1
+63,Location header field,Condition,DELETE request,Condition,Single Timer Stop,0,0,0,0,0,1747,0,0
+64,NEF,manage,Service,include,Service Description,0,0,0,0,0,826,0,1
+65,ive information,coordinate,SA3,responsibility,Sol,0,0,0,1,0,4039,1,1
+66,Annex B,follows rules,Flow-Number AVP,type,Unsigned32,0,1,0,0,1,2,0,1
+67,UE selects the E-UTRA cell after detection of radio link failure in NR cell,Condition,Test Purpose,Condition,NR sidelink reception,0,0,0,0,0,4555,0,1
+68,radio link monitoring,use,subcarrier spacing,use,PDSCH,0,0,0,0,0,503,1,1
+69,SIP Digest Authentication Data,Condition,HSS,Condition,Implicit registration,0,0,0,0,0,1073,0,0
+70,Document resource archetype,Condition,clause C.1,Condition,Individual Context resource,0,1,0,1,1,3,1,1
+71,UMTS UE,capture,Trace Record for UE location information,triggered by,management based activation,0,0,0,1,0,1904,1,1
+72,Data types,include,alternative data types,exclude,this specification,0,1,1,1,1,2,0,0
+73,section 6.2.3.2.1)##,Condition,authentication resources,represent,resource,0,0,0,0,0,1192,1,1
+74,NF Group IDs,represent,subscriber information,include,routing indicator,0,0,0,0,0,4519,1,1
+75,Automatic mode,Condition,PLMN selection,apply,mode 83,0,1,0,0,0,7,0,1
+76,UDSF Timer Service,"run,search",Timer,Condition,Timer Expiry Notify,0,0,0,0,0,3216,0,0
+77,on-network architectural model,Condition,PLMN,Condition,Location Number,0,0,0,0,0,334,0,0
+78,present document,Condition,satellite access operation,support,NR User Equipment (UE),0,0,0,0,0,1160,0,1
+79,INACTIVE,value,3GPPPSDataOffStatus,Condition,3GPP PS data off status,0,0,0,0,0,2347,0,1
+80,DIRECT_DISCOVERY,has_value,ProseFunctionality,Condition,DIRECT_COMMUNICATION,0,0,0,0,0,8,0,1
+81,Ndccf_DataManagement service,support,NF service consumers,enable,analytics exposure procedures,0,0,0,0,0,3784,0,1
+82,AMF,revoke,slice-specific authentication and authorization result,Condition,Revocation Notification,0,0,0,1,0,130,1,1
+83,Paging,interact with,eDRX,support,BCCH modification,0,1,0,1,1,3,1,1
+84,Application Qo,Condition,7.11)##,Condition,synchronization purposes,0,0,1,1,0,4480,1,1
+85,MME functions,Condition,3GPP TR 21.905 [1],Condition,FQDN,0,0,0,0,1,5,0,1
+86,reference point representation,represent,network functions,enable,service-based representation,0,0,0,0,0,3691,0,1
+87,Nhss_UEAuthentication service,consume,UDM,Condition,upuXmacIue,0,0,0,0,0,2848,0,0
+88,error handling,role,SCS/AS,interface,T8 reference point,0,0,0,0,0,22,0,1
+89,ΔFRaster,Condition,Symbols,Condition,Nchf,0,0,0,0,0,3649,0,1
+90,Identity,include,Confirm location service usage notification,send,location management server,0,0,0,0,0,540,0,1
+91,NF Group ID mapping,unsubscribe,Unsubscribe service operation,unsubscribe,data change notification,0,1,0,0,0,55,0,1
+92,solution #x,correspond,MM-specific provisioning policy API,provide,SEAL NRM server,0,0,0,0,0,3484,0,1
+93,consumer,Condition,5G System architecture,Condition,SIDF,0,0,0,0,0,573,0,1
+94,UE,transmit,UECapabilityInformation message,Condition,UECapabilityEnquiry message,0,0,0,0,0,81,0,0
+95,Table 6.1.6.5.1-1,Condition,Binary Data Types,included in,SMS Payload Information,0,0,0,0,0,7,0,1
+96,V2X sidelink communication,use,GNSS,Condition,Test Purpose,0,0,0,0,0,4857,1,1
+97,AUTH_FAIL,result,UUAA,include,AuthMsgType,0,0,0,0,0,1276,0,0
+98,MCPTT group,participate,MCPTT service,Condition,on-network MCPTT service,0,0,0,0,0,1834,0,0
+99,Confirm location service subscription,Condition,VAL server,subscribe,SEAL LMS notifications,0,0,0,0,1,5,0,1
+100,PLMN selection,Condition,Automatic mode,use,PLMN selection in shared network environment,0,0,0,0,0,13,0,1
+101,6.1.3.2.1)##,Condition,network slices,support,slice-authentication resources,0,0,0,0,1,2,0,1
+102,cause attribute,Condition,Table,Condition,MICOModeIndication,0,0,0,0,0,325,0,1
+103,File Distribution,support,Distribute_File service operation,support,Termination of File Distribution,0,0,0,0,0,4590,0,0
+104,ue-authentications,include,Resource URI,reference,Table 6.1.3.2.2-1,0,0,0,0,0,4378,0,0
+105,subscription,Condition,"Data related to subscription, identification and number",contain,domain,0,1,1,1,0,13,1,1
+106,NF Service Consumer,issue,UDR,send,NF service consumer,0,0,0,0,0,3403,1,1
+107,AS,perform,deregister,initiate,service consumer,0,0,0,0,0,2590,0,1
+108,NEF,example,NF,request,Npkmf_ResolveRemoteUserId service,0,0,0,0,0,2766,0,1
+109,User Equipment,represent,UE 4,Condition,clause 5,0,0,0,0,0,3447,0,0
+110,3GPP TR 21.905 [1],Condition,MME functions,execute,MME Application,0,0,0,0,0,11,0,1
+111,5G PKMF,provide,Service,include,Service Description,0,0,0,0,0,4586,0,1
+112,energy consumption information,collect,Solution #18,maintain,spatial maps,0,0,0,0,0,1168,0,1
+113,3GPP TR 21.905 [1],Condition,A-DACM,Condition,3GPP TR 21.905,0,0,0,0,0,589,1,1
+114,5G System architecture,enable,Data Storage and Retrieval,use,consumer,0,0,0,0,0,29,0,1
+115,calledIdentity,Condition,Table 6.1.6.2.8.6-1,Condition,CalledIdentityChange,0,1,1,1,1,2,1,1
+116,AMF,host,slice replacement,Condition,Slice replacement related policy control requirements,0,0,0,0,0,2696,0,0
+117,6.1)##,Condition,Solution #1,Condition,multi-hop,0,1,0,0,1,2,0,1
+118,Ngmlc_Location service,enable,consumer NF,use,Retrieve,0,0,0,0,0,23,0,0
+119,detailed APIs,discuss,normative phase,Condition,SEAL-LM procedure,0,0,0,0,0,1995,0,1
+120,ProseFunctionality,Condition,DIRECT_DISCOVERY,enable,ProSe,0,1,1,1,1,5,1,1
+121,Sh reference point,Condition,3GPP TS 23.218,Condition,General Architecture,0,1,0,1,1,4,1,1
+122,ValueCount,contain,value,Condition,Table,0,0,0,0,0,500,0,0
+123,SCEF PDN Connection,Condition,clause,Condition,AuthConfirmationData,0,0,0,0,0,997,0,1
+124,Table 6.1.6.3.2-1,Condition,Type Definition,Condition,Table 5.6.3.2-1,0,0,0,0,1,5,0,1
+125,reporting threshold,Condition,NF,select,Solution #29,0,0,0,0,0,638,0,1
+126,Energy Information Analytics,use,Solution#12,define,input data collection parameters,0,1,0,0,1,3,0,1
+127,USS Initiated Re-authentication and Re-authorization,Condition,U,Condition,Naf_Authentication_Notification,0,1,1,1,1,2,1,1
+128,supi,contain,ResolveResponse,Condition,SUPI,0,0,0,1,0,563,1,1
+129,MCData client,Condition,local policy,Condition,functional entity,0,0,0,0,0,3076,0,1
+130,charging triggers,support,Online Charging System,Condition,charging communications,0,1,0,1,1,5,0,0
+131,AF,use,Rx reference point,Condition,"AF)##
+(",0,0,0,0,0,514,0,0
+132,rejected,include,Decision announcement,notify,main mailing lists,0,0,0,0,0,1189,0,1
+133,AMF,use,Authenticate,Condition,NSSAAMessageType,0,0,0,0,0,1135,0,1
+134,prose-auth,generate,AUSF,manage,subresource,0,0,0,0,1,5,0,1
+135,ue-authentication,Condition,authCtxId,Condition,clause 6.2.6,0,0,0,0,0,4255,0,1
+136,clause 5.4,Condition,JSON,Condition,application/json,0,0,0,0,0,3238,0,1
+137,Power dynamic range,no power control,downlink,Condition,study phase,0,1,0,1,1,5,1,0
+138,Key issue #8,address,etaverse service,require,multiple devices,0,1,0,0,1,2,0,1
+139,hxresStar,contain,Av5gAka,contain,rand,0,1,0,0,1,3,0,1
+140,AA,Condition,TR 21.905 [1],override,No-transmit zones,0,0,0,0,0,3740,0,0
+141,Table,Condition,cause attribute,reference,application errors,0,0,0,0,0,327,0,1
+142,Mission Critical Data,require,5GS,Condition,clause 5.3,0,0,0,0,0,2932,0,1
+143,ProblemDetailExtension,include,Record,part of,NotificationSubscription,0,0,0,0,0,936,0,1
+144,Circuit Switched,support,subscriber data,support,Packet Switched,0,1,0,0,0,9,0,1
+145,media player,Condition,7.3.4)##,Condition,Multicast MBS session,0,1,1,1,1,2,1,1
+146,V2X messages,send receive exchange,VAE_MessageDelivery,communicate with,VAE Server,0,0,0,1,0,2969,1,1
+147,AlertLimit,Condition,verticalProtectionLevel,Condition,3GPP TS 37.355,0,1,0,0,1,5,1,1
+148,Deleting Data,Condition,204 No Content,Condition,"Nchf_OfflineOnlyCharging_Release)##
+(",0,0,0,0,1,5,0,0
+149,Solution #1,Condition,"5G ProSe)##
+(relationship<",Condition,UE-to-Network,0,1,0,0,0,6,0,1
+150,reauthNotifUri,Condition,Table 6.1.5.2.2-1,define,resource URI variables,0,1,0,1,1,2,1,1
+151,UPF Event Exposure service,provide,UPF,study,Key Issue #3,0,0,0,0,0,1711,0,1
+152,transmitter characteristics,Condition,normal operating conditions,require,Receive configurations,0,0,0,0,0,6,0,1
+153,Npkmf_PKMFKeyRequest API,Condition,Feature negotiation,Condition,Table 6.3.8-1,0,0,0,0,0,9,0,1
+154,Table 6.1.6.2.5-1,Condition,autn,contain,Av5gAka,0,0,0,0,1,2,0,1
+155,Locally Significant Part,Condition,Location Number,Condition,PLMN,0,0,0,0,0,2221,1,1
+156,RecordMeta,include,ProblemDetailExtension,Condition,Table 6.1.6.4.3-1,0,0,0,0,0,2180,0,1
+157,simple data types,define,clause 6.1.6.3.1,reference,data structures,0,0,0,1,0,8,1,0
+158,USER_NOT_FOUND,Condition,Nudr_GroupIDmap service,Condition,NF Group ID,0,0,0,0,0,525,0,1
+159,media context,create,Nmf_MRM_Create service operation,Condition,Nmf_MRM_Create,0,0,0,0,0,306,0,1
+160,application/json,Condition,Content type,"Condition,support",JSON,0,0,0,1,0,7,1,1
+161,Measurements for UE fulfilling low mobility criteria,apply under,low mobility criteria,Condition,UE,0,0,1,1,0,13,1,1
+162,apiRoot,Condition,Table 6.1.3.4.2-1,Condition,Resource URI,0,0,1,1,0,17,1,1
+163,7.3.3.13,Condition,FEC,Condition,MC service server,0,0,0,0,0,4321,1,1
+164,Enumeration,"Condition,defined in",6.1.6.3,"Condition,defined in",Simple data types,0,0,0,0,0,8,0,1
+165,Binary Data Types,Condition,Table 6.1.6.5.1-1,Condition,SMS Payload Information,0,1,0,1,0,9,1,1
+166,Sidelink positioning architecture,Condition,5G network,occur in,I to GUTI,0,0,0,0,0,6,0,1
+167,energy related information,Condition,Solution #20,Condition,UP report,0,0,0,0,0,2798,0,1
+168,Table 6.1.6.2.1.13-1,Condition,RoamingQBCInformation,used in,5G data connectivity charging,0,0,0,0,0,3147,0,0
+169,"Decision announcement)##
+(relationship",Condition,Decision announcement,notify,main mailing lists,0,0,0,1,0,1224,1,1
+170,Energy credit based policy control,include,Solution #23,include,Energy credit Provisioning,0,1,0,1,1,2,1,1
+171,subscriber data,support,Circuit Switched,Condition,CS_TO_PS,0,1,0,0,1,3,0,0
+172,converged charging,enable,Bindings for NEF Northbound API converged charging,Condition,TS 32.291,0,0,0,0,0,1206,0,0
+173,ion flows,include,information flows,Condition,present document,0,0,0,0,1,5,0,1
+174,clause 7,specify,protocols,describe,General,0,0,0,0,0,2436,0,1
+175,MultipleUnitInformation,support,Network slice admission control charging,used in,AllocatedUnit,0,0,0,0,0,725,0,1
+176,Application Qo,address,synchronization purposes,Condition,7.11)##,0,0,0,1,0,4482,0,0
+177,"Slice replacement related policy control requirements)##
+(",Condition,AMF,perform,I to GUTI,0,0,0,0,0,3057,0,1
+178,online charging,Condition,Debit / Reserve Units information,Condition,SCEF,0,0,0,1,1,2,1,0
+179,6.2.6.2.1)##,Condition,resource represent,Condition,6.3.6.2.1)##,0,0,0,0,0,2846,0,0
+180,keying material,request,custom operation,is,cancel-location,0,0,0,0,0,1869,0,1
+181,"Data related to subscription, identification and number",Condition,subscription,Condition,Requested Data,0,0,0,0,1,4,0,1
+182,"Trace Stream Heartbeat administrative message)##
+(relationship<",Condition,Transport protocol level keep-alive mechanisms,Condition,IETF RFC 6455,0,1,0,0,1,2,0,1
+183,deregister,perform,AS,use,Service Operation,0,0,0,0,0,2563,0,1
+184,IMSI,derived_from,HLR id(s),include,MCC,0,0,0,1,0,847,1,1
+185,ion_Get,provide,UE,apply to,Measurements for UE fulfilling low mobility criteria,0,0,0,0,0,1516,0,0
+186,PDSCH,Condition,FR1,assumption,Io,0,0,0,1,0,316,1,1
+187,ChargingData type,Condition,notifyUri,Condition,Callback URI variables,0,0,0,0,0,1342,0,0
+188,eDRX,interact with,Paging,notify,BCCH modification,0,1,1,1,1,1,1,1
+189,"present document)##
+(relationship<",Condition,present document,Condition,FRMCS,0,0,0,0,0,20,0,1
+190,5G networks,Condition,User Plane Function,involve,UPF information exchange,0,0,0,0,0,7,0,1
+191,"IP v4 address)##
+(relationship<",Condition,PLMN,reside_in,Closed Subscriber Group,0,0,0,0,1,4,0,1
+192,reauthNotifUri,contain,Target URI,use,Resource URI variables,0,0,0,1,0,7,0,0
+193,FRMCS Application,Condition,successful self-test,Condition,Service flows,0,0,0,0,0,56,0,0
+194,SoR security material,generate,custom operation,used for,location-update,0,0,0,0,0,493,0,1
+195,AUTH_FAIL,involve,UUAA,Condition,Table 5.1.6.3.6-1,0,0,0,0,0,1315,0,0
+196,SL positioning/ranging,Condition,6.7)##,Condition,Solution #7,0,1,1,1,1,2,1,1
+197,ing NF,manage,Service Ope,use,NEF,0,0,0,0,0,2275,1,1
+198,Meta S,applicable to,Simple data types,Condition,"Simple data types)##
+<|",0,0,0,0,0,1025,0,0
+199,protocols,specify,clause 6,defined_in,Service Based Architecture,0,0,0,1,0,7,0,0

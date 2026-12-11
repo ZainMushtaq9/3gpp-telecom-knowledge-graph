@@ -1,0 +1,3 @@
+method,accuracy_at_1,accuracy_at_5,correct_at_1,correct_at_5,n_questions,provenance
+"KG method, best model TransE",0.0,0.2,0,40,200,"phase12_final_run_2026-12-08: 68-final-run.ipynb (49 cells, SUCCESS, 4382.0 s); base cells 1-40 reproduce the corrected run (68-corrected-run.ipynb) byte-identically"
+TF-IDF retrieval baseline,0.11,0.275,22,55,200,"phase12_final_run_2026-12-08: 68-final-run.ipynb (49 cells, SUCCESS, 4382.0 s); base cells 1-40 reproduce the corrected run (68-corrected-run.ipynb) byte-identically"
