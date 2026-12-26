@@ -92,4 +92,4 @@ Three simulated reviewers, consolidated verdict **MAJOR REVISION** — R1 Method
 
 **Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
 
-**Free tools:** [CreatorToolbox](https://zainmushtaq9.github.io/creator-toolbox/) — 60 free online tools for creators, no sign-up
+**Free tools:** [CreatorToolbox](https://zainmushtaq9.github.io/creator-toolbox/) — 65 free online tools for creators, no sign-up
